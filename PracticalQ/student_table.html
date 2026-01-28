@@ -1,0 +1,90 @@
+<!--Design a web page using HTML and CSS to display student information in a well-formatted table.-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Styled HTML Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+        }
+
+        .table-container {
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #d1e7dd;
+        }
+
+        caption {
+            caption-side: top;
+            margin-bottom: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="table-container">
+    <table>
+        <caption>Student Details</caption>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Branch</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Nitika</td>
+            <td>CSE-AI</td>
+            <td>89</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Rahul</td>
+            <td>CSE</td>
+            <td>76</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Priya</td>
+            <td>IT</td>
+            <td>92</td>
+        </tr>
+        <tr>
+            <td>104</td>
+            <td>Aman</td>
+            <td>ECE</td>
+            <td>68</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>

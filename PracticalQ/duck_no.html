@@ -1,0 +1,97 @@
+<!--
+JavaScript Program to Check Whether a Number is a Duck Number
+Duck numbers are numbers that contain the digit '0', but not as the first digit.
+Example:
+Input  : 1023
+Output : Duck Number
+Input  : 0123
+Output : Not a Duck Number
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Duck Number Checker</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .card {
+            background: white;
+            padding: 35px 45px;
+            border-radius: 14px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 350px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 18px;
+        }
+        input {
+            width: 80%;
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #0072ff;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #005ad1;
+        }
+        #result {
+            margin-top: 18px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Duck Number Checker</h2>
+    <input type="number" id="num" placeholder="Enter a number">
+    <br>
+    <button onclick="checkDuck()">Check</button>
+    <p id="result"></p>
+</div>
+
+<script>
+    function isDuckNumber(number) {
+        let str = number.toString();
+
+        if(str[0] === '0') {
+            return false;
+        }
+
+        return str.includes('0');
+    }
+
+    function checkDuck() {
+        let num = document.getElementById("num").value;
+
+        if(isDuckNumber(num)) {
+            document.getElementById("result").innerHTML = num + " is a Duck Number.";
+        } else {
+            document.getElementById("result").innerHTML = num + " is NOT a Duck Number.";
+        }
+    }
+</script>
+
+</body>
+</html>

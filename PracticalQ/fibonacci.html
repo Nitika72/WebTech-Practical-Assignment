@@ -1,0 +1,92 @@
+<!--
+JavaScript Program to Print the Fibonacci Sequence
+The Fibonacci sequence is: 0, 1, 1, 2, 3, 5, 8, 13, ...
+Each term is the sum of the previous two terms.
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fibonacci Sequence</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .card {
+            background: #fff;
+            padding: 35px 45px;
+            border-radius: 14px;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 360px;
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 18px;
+        }
+        input {
+            width: 80%;
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #185a9d;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0f3d6e;
+        }
+        #result {
+            margin-top: 18px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Fibonacci Sequence Generator</h2>
+    <input type="number" id="num" placeholder="Enter number of terms">
+    <br>
+    <button onclick="printFibonacci()">Generate</button>
+    <p id="result"></p>
+</div>
+
+<script>
+    function fibonacci(n) {
+        let a = 0, b = 1;
+        let series = "";
+
+        for(let i = 1; i <= n; i++) {
+            series += a + " ";
+            let next = a + b;
+            a = b;
+            b = next;
+        }
+        return series;
+    }
+
+    function printFibonacci() {
+        let n = parseInt(document.getElementById("num").value);
+        document.getElementById("result").innerHTML =
+            "Fibonacci Series: <br>" + fibonacci(n);
+    }
+</script>
+
+</body>
+</html>

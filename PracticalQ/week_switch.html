@@ -1,0 +1,74 @@
+<!-- Day of the Week: Use a switch statement to print the name of the day based on a number (1 for Monday, 2 for Tuesday, etc.) -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day of the Week</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin-top: 100px;
+        }
+        input {
+            padding: 8px;
+            font-size: 16px;
+        }
+        button {
+            padding: 8px 15px;
+            font-size: 16px;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Day of the Week Finder</h2>
+
+    <input type="number" id="day" placeholder="Enter number (1-7)">
+    <button onclick="showDay()">Check Day</button>
+
+    <p id="result"></p>
+
+    <script>
+        function showDay() {
+            let num = parseInt(document.getElementById("day").value);
+            let dayName;
+
+            switch(num) {
+                case 1:
+                    dayName = "Monday";
+                    break;
+                case 2:
+                    dayName = "Tuesday";
+                    break;
+                case 3:
+                    dayName = "Wednesday";
+                    break;
+                case 4:
+                    dayName = "Thursday";
+                    break;
+                case 5:
+                    dayName = "Friday";
+                    break;
+                case 6:
+                    dayName = "Saturday";
+                    break;
+                case 7:
+                    dayName = "Sunday";
+                    break;
+                default:
+                    dayName = "Invalid input! Please enter a number between 1 and 7.";
+            }
+
+            document.getElementById("result").innerHTML = dayName;
+        }
+    </script>
+
+</body>
+</html>

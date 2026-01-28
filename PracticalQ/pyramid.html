@@ -1,0 +1,33 @@
+<!--Write a JavaScript program to construct the following pattern, using a nested for loop.
+ 
+*  
+* *  
+* * *  
+* * * *  
+* * * * *  
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Star Pattern</title>
+</head>
+<body>
+
+<h2>Star Pattern</h2>
+<p id="pattern"></p>
+
+<script>
+    let pattern = "";
+
+    for(let i = 1; i <= 5; i++) {
+        for(let j = 1; j <= i; j++) {
+            pattern += "* ";
+        }
+        pattern += "<br>";
+    }
+
+    document.getElementById("pattern").innerHTML = pattern;
+</script>
+
+</body>
+</html>

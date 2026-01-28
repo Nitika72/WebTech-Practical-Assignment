@@ -1,0 +1,33 @@
+<!--Sum of Multiples of 3 and 5 under 1000
+Write a JavaScript program to sum 3 and 5 multiples under 1000.
+Perform all programs using function.
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum of Multiples of 3 and 5</title>
+</head>
+<body>
+
+<h2>Sum of Multiples of 3 and 5 under 1000</h2>
+<p id="result"></p>
+
+<script>
+    function sumOfMultiples() {
+        let sum = 0;
+
+        for(let i = 1; i < 1000; i++) {
+            if(i % 3 === 0 || i % 5 === 0) {
+                sum += i;
+            }
+        }
+        return sum;
+    }
+
+    document.getElementById("result").innerHTML =
+        "The sum is: " + sumOfMultiples();
+</script>
+
+</body>
+</html>
